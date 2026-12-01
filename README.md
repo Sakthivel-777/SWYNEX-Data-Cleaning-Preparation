@@ -1,7 +1,7 @@
 # Superstore Sales Dataset: Data Cleaning
 
 **Dataset:** Sample - Superstore (public retail sales dataset)
-**Tool used:** Google Sheets (manual cleaning, no code)
+**Tool used:** Microsoft Excel and Google Sheets (manual cleaning, no code)
 **Raw data:** 9,994 rows × 21 columns
 **Cleaned data:** 9,993 rows × 21 columns
 
@@ -33,4 +33,4 @@
 - About 1,871 rows have negative Profit. These look like genuine discount losses, not errors, so I kept them.
 
 ## Method
-Imported the CSV into Google Sheets with "Convert text to numbers, dates, and formulas" turned off so that dates and postal codes were not auto-changed. Each fix used a helper column; results were pasted back as values (Ctrl + Shift + V) and the helper column was deleted.
+Imported the CSV into Excel and Google Sheets (used for some work)  with "Convert text to numbers, dates, and formulas" turned off so that dates and postal codes were not auto-changed. Each fix used a helper column; results were pasted back as values (Ctrl + Shift + V) and the helper column was deleted.
