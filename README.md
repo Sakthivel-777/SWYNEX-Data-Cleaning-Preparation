@@ -8,7 +8,7 @@
 ## Files
 | File | Description |
 |---|---|
-| `Sample_-_Superstore.csv` | Original raw file |
+| `Sample-Superstore.csv` | Original raw file |
 | `cleaned_Superstore.csv` | Cleaned dataset, ready for analysis |
 | `README.md` | This file |
 
