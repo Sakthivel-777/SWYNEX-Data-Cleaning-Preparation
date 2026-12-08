@@ -30,7 +30,7 @@
 ## Known issues left unchanged
 - 32 Product IDs map to more than one Product Name. Fixing this needs the original product catalogue, so I left it as is.
 - Postal code 92024 appears under two cities (San Diego and Encinitas).
-- About 1,871 rows have negative Profit. These look like genuine discount losses, not errors, so I kept them.
+- About 1,870 rows have negative Profit. These look like genuine discount losses, not errors, so I kept them.
 
 ## Method
 Imported the CSV into Excel and Google Sheets (used for some work)  with "Convert text to numbers, dates, and formulas" turned off so that dates and postal codes were not auto-changed. Each fix used a helper column; results were pasted back as values (Ctrl + Shift + V) and the helper column was deleted.
