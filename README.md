@@ -1,6 +1,6 @@
 # Superstore Sales Dataset: Data Cleaning
 
-**Dataset:** Sample  -  Superstore (public retail sales dataset)
+**Dataset:** Sample - Superstore (public retail sales dataset)
 **Tool used:** Microsoft Excel and Google Sheets (manual cleaning, no code)
 **Raw data:** 9,994 rows × 21 columns
 **Cleaned data:** 9,993 rows × 21 columns
